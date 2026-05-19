@@ -1,0 +1,6 @@
+# Docker volumes & données locales
+myhadoop/
+
+# Fichiers sensibles (si ajoutés plus tard)
+.env
+*.local
