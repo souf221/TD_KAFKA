@@ -1,5 +1,7 @@
 # Docker volumes & données locales
 myhadoop/
+work/hdfs-data/
+work/checkpoints/
 
 # Fichiers sensibles (si ajoutés plus tard)
 .env
